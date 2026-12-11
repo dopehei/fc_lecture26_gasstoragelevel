@@ -1,0 +1,12 @@
+{
+  "algorithm": "sarima",
+  "parameters": {
+    "order": [1, 1, 1],
+    "seasonal_order": [1, 1, 1, 12],
+    "trend": "n",
+    "maxiter": 200
+  },
+  "frequency": "MS",
+  "horizon_periods": 3,
+  "history_periods": 12
+}
